@@ -1,5 +1,6 @@
-import { Head, Link } from '@inertiajs/react';
+import { Head } from '@inertiajs/react';
 
+import IterationCard from '@/components/iteration-card';
 import { conceptIterations } from '@/content/concepts';
 import { images, iterations, product } from '@/content/press';
 
@@ -48,31 +49,9 @@ export default function Index() {
                         </p>
                     </header>
 
-                    <ul role="list" className="mt-16 grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-3">
+                    <ul role="list" className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
                         {iterations.map((iteration) => (
-                            <li key={iteration.slug}>
-                                <Link
-                                    href={`/${iteration.slug}`}
-                                    className="group block border-t border-navy-900/15 pt-6"
-                                >
-                                    <div className="flex items-baseline justify-between gap-4">
-                                        <span className="font-mono text-sm/6 text-navy-600 tabular-nums">
-                                            {iteration.number}
-                                        </span>
-                                        <span className="text-sm/6 text-navy-900/50">{iteration.era}</span>
-                                    </div>
-
-                                    <h2 className="mt-4 text-2xl font-medium tracking-tight group-hover:text-navy-600">
-                                        {iteration.title}
-                                    </h2>
-
-                                    <p className="mt-2 max-w-[48ch] text-base/7 text-pretty text-navy-900/70">
-                                        {iteration.blurb}
-                                    </p>
-
-                                    <p className="mt-4 text-sm/6 text-navy-900/50">{iteration.type}</p>
-                                </Link>
-                            </li>
+                            <IterationCard key={iteration.slug} iteration={iteration} />
                         ))}
                     </ul>
 
@@ -85,36 +64,10 @@ export default function Index() {
 
                         <ul
                             role="list"
-                            className="mt-12 grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-3"
+                            className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3"
                         >
                             {conceptIterations.map((iteration) => (
-                                <li key={iteration.slug}>
-                                    <Link
-                                        href={`/${iteration.slug}`}
-                                        className="group block border-t border-navy-900/15 pt-6"
-                                    >
-                                        <div className="flex items-baseline justify-between gap-4">
-                                            <span className="font-mono text-sm/6 text-navy-600 tabular-nums">
-                                                {iteration.number}
-                                            </span>
-                                            <span className="text-sm/6 text-navy-900/50">
-                                                {iteration.era}
-                                            </span>
-                                        </div>
-
-                                        <h3 className="mt-4 text-2xl font-medium tracking-tight group-hover:text-navy-600">
-                                            {iteration.title}
-                                        </h3>
-
-                                        <p className="mt-2 max-w-[48ch] text-base/7 text-pretty text-navy-900/70">
-                                            {iteration.blurb}
-                                        </p>
-
-                                        <p className="mt-4 text-sm/6 text-navy-900/50">
-                                            {iteration.type}
-                                        </p>
-                                    </Link>
-                                </li>
+                                <IterationCard key={iteration.slug} iteration={iteration} level="h3" />
                             ))}
                         </ul>
                     </div>
