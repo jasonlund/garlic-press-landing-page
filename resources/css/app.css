@@ -6,6 +6,70 @@
 @source '../views/**/*.blade.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /*
+     * Fixed brand palette — sampled from the Amazon store, shop.brianlagerstrom.com
+     * and the launch email. Every iteration keeps these; only type and layout change.
+     */
+    --color-sage-50: #f3f7f4;
+    --color-sage-100: #e7ede9;
+    --color-sage-200: #d5e0d9;
+    --color-sage-300: #b8c9bf;
+
+    --color-navy-500: #3c5590;
+    --color-navy-600: #2d4276;
+    --color-navy-700: #24355f;
+    --color-navy-800: #1a2748;
+    --color-navy-900: #0d1c3f;
+
+    /* Per-iteration type. Names map to the era each face belongs to. */
+
+    /* 01 · 1920s Bauhaus — Jost stands in for Futura, Space Mono for Graebenbach Mono */
+    --font-bauhaus: 'Jost', ui-sans-serif, sans-serif;
+    --font-bauhaus-mono: 'Space Mono', ui-monospace, monospace;
+
+    /* 02 · 1950s catalog — Libre Franklin is a Franklin Gothic revival */
+    --font-catalog: 'Libre Franklin', ui-sans-serif, sans-serif;
+    --font-catalog-slab: 'Roboto Slab', ui-serif, serif;
+
+    /* 03 · 1960s Braun/Swiss — Jost for Futura headings, Archivo for Univers body */
+    --font-swiss: 'Archivo', ui-sans-serif, sans-serif;
+    --font-swiss-display: 'Jost', ui-sans-serif, sans-serif;
+
+    /* 04 · 1980s Japanese catalogue — one humanist grotesk, 400 only */
+    --font-japan: 'Hanken Grotesk', ui-sans-serif, sans-serif;
+
+    /* 05 · 2010s DTC editorial — Work Sans body, Fraunces display */
+    --font-dtc: 'Work Sans', ui-sans-serif, sans-serif;
+    --font-dtc-display: 'Fraunces', ui-serif, serif;
+
+    /* 06 · Near-future instrument — Geist pair, both free from Vercel */
+    --font-instrument: 'Geist', ui-sans-serif, sans-serif;
+    --font-instrument-mono: 'Geist Mono', ui-monospace, monospace;
+
+    /* 07 · 1980s–90s Sears wishbook — tight Helvetica-family, price-forward */
+    --font-wishbook: 'Archivo', ui-sans-serif, sans-serif;
+    --font-wishbook-condensed: 'Barlow Condensed', ui-sans-serif, sans-serif;
+
+    /* 08 · 1990s–2000s infomercial — heavy condensed caps that shout */
+    --font-infomercial: 'Anton', ui-sans-serif, sans-serif;
+    --font-infomercial-body: 'Barlow Condensed', ui-sans-serif, sans-serif;
+
+    /* 09 · 1890s handbill — woodtype display over a period text serif */
+    --font-frontier: 'Rye', ui-serif, serif;
+    --font-frontier-text: 'IM Fell English', ui-serif, serif;
+
+    /*
+     * Concept-only neutrals. The brand palette above is unchanged; these are
+     * paper and ink stocks so the three period concepts can sit on something
+     * other than sage without introducing a new brand hue.
+     */
+    --color-paper-50: #faf6ec;
+    --color-paper-100: #f2ebd9;
+    --color-paper-200: #e3d7ba;
+    --color-paper-300: #c9b78d;
+    --color-newsprint: #ece8e1;
+    --color-ink: #241c14;
+
+    /* Default for the index/chooser page */
+    --font-sans: 'Work Sans', ui-sans-serif, system-ui, sans-serif;
 }
