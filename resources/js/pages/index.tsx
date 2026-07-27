@@ -40,7 +40,7 @@ export default function Index() {
                             {product.brand}
                         </p>
                         <h1 className="mt-4 max-w-[24ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl">
-                            Six directions for the {product.name}
+                            Nine directions for the {product.name}
                         </h1>
                         <p className="mt-6 max-w-[56ch] text-lg/8 text-pretty text-navy-900/70 sm:text-base/7">
                             Same product, same copy, same palette. An arc through a century of how a
