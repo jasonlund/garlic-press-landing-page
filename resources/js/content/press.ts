@@ -18,7 +18,7 @@
  * ─────────────────────────────────────────────────────────────────────────────
  *
  * Media slots carry a still plus an optional `video`. Adding a `video` path to a
- * slot swaps it to autoplaying b-roll across all six iterations at once — the
+ * slot swaps it to autoplaying b-roll across all nine iterations at once — the
  * still stays on as the poster frame and the fallback.
  */
 
